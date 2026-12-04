@@ -58,6 +58,10 @@ ns.RegisterPoints(ns.FORBIDDENREACH, {
         criteria=58830,
         quest=nil,
         npc=203353,
+        loot={
+            {197000, quest=69200}, -- Cliffside Wylderdrake: Coiled Horns
+            {203463, quest=74359}, -- Atrenosh's Journal
+        },
         note="Spawns anywhere",
         vignette=5635,
     },
